@@ -60,4 +60,4 @@ All commands are run from the root of the project, from a terminal:
 Check out [LAB-CH3](https://github.com/LaB-CH3) for a growing collection of current and future templates.
 
 If you’ve found this helpful, consider fueling my creativity!  
-[![Buy me a coffee](https://www.buymeacoffee.com/assets/img/custom_images/orange_img.png)](https://ko-fi.com/indieteamofone)
+[![Buy me a coffee](https://www.buymeacoffee.com/assets/img/custom_images/orange_img.png)](https://ko-fi.com/heyanthonycharles)
