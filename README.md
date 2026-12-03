@@ -4,11 +4,11 @@ Landing page template for mirco SaaS products
 
 ### Live demo
 
-(https://idol.indiebold.com/)
+(https://splendid-begonia-62bb48.netlify.app)
 
 ### Upgrade to Astrodol Pro version
 
-(https://idolpro.indiebold.com/)
+(https://idolpro.netlify.app)
 
 ## 🚀 Project Structure
 
